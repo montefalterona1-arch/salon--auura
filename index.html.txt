@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aura Salon & Spa - Contact Card</title>
+<style>
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+body {
+background-color: #f4f6f8;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+padding: 20px;
+}
+.card {
+background: #ffffff;
+width: 100%;
+max-width: 400px;
+border-radius: 20px;
+box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+padding: 30px 24px;
+text-align: center;
+}
+.avatar {
+width: 90px;
+height: 90px;
+border-radius: 50%;
+background-color: #007aff;
+color: #ffffff;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 36px;
+font-weight: bold;
+margin: 0 auto 16px auto;
+}
+h1 {
+font-size: 22px;
+color: #1c1c1e;
+margin-bottom: 4px;
+}
+p.subtitle {
+font-size: 14px;
+color: #8e8e93;
+margin-bottom: 24px;
+}
+.btn-save {
+display: block;
+width: 100%;
+background-color: #007aff;
+color: #ffffff;
+text-decoration: none;
+font-weight: 600;
+font-size: 16px;
+padding: 14px 0;
+border-radius: 12px;
+margin-bottom: 24px;
+box-shadow: 0 4px 12px rgba(0, 122, 255, 0.25);
+}
+.btn-save:active {
+opacity: 0.85;
+}
+.actions {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+.action-row {
+display: flex;
+align-items: center;
+padding: 12px 16px;
+background-color: #f2f2f7;
+border-radius: 10px;
+text-decoration: none;
+color: #1c1c1e;
+font-weight: 500;
+font-size: 15px;
+}
+.action-row span {
+margin-right: 12px;
+font-size: 18px;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+<div class="avatar">A</div>
+<h1>Aura Salon & Spa</h1>
+<p class="subtitle">Beauty & Hair Salon</p>
+
+<!-- DOWNLOAD DIRECT VCF CONTACT -->
+<a href="contact.vcf" class="btn-save" download>📇 Save Contact to Phone</a>
+
+<!-- QUICK ACTIONS -->
+<div class="actions">
+<a href="tel:+1234567890" class="action-row">
+<span>📞</span> Call Us
+</a>
+<a href="mailto:contact@aurasalon.com" class="action-row">
+<span>✉️</span> Email Us
+</a>
+<a href="https://www.aurasalon.com" target="_blank" class="action-row">
+<span>🌐</span> Visit Website
+</a>
+</div>
+</div>
+
+</body>
+</html>
